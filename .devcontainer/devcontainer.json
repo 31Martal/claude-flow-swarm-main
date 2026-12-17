@@ -1,5 +1,5 @@
 {
-  "name": "Claude-Flow Swarm",
+  "name": "Claude-Flow Swarm Premium",
   "image": "mcr.microsoft.com/devcontainers/universal:2",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {},
@@ -12,5 +12,6 @@
     }
   },
   "postCreateCommand": "npm install -g @anthropic-ai/claude-code claude-flow@latest",
-  "remoteUser": "vscode"
+  "remoteUser": "vscode",
+  "hostRequirements": { "cpus": 4, "memory": "16gb" }
 }
